@@ -8,6 +8,7 @@ Au final le Pleco fait partie de ces outils dont la construction se développe d
 L’accès en open source devrait favoriser la diffusion du Pleco. Les professionnels actuellement intéressés par le Pleco sont du domaine de la CR mais nous espérons pouvoir sensibiliser d’autres secteurs professionnels (corrosion métallique et sa prévention, etc).
 
 ## Do it yourself!
+
 Le Pleco a été imaginé comme un outil à fabriquer soi-même à partir de fichiers disponibles en open source ([voir section Téléchargement](<insert the link to relevant GitHub page>)).
 
 Tout professionnel (conservateur-restaurateur ou autre) peut à partir de ces fichiers réaliser son propre Pleco.
