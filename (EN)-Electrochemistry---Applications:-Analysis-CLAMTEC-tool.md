@@ -2,11 +2,13 @@ Ecorr measurements used by corrosion scientists only provide trends in electroch
 
 The CLAMTEC tool has been used to determine the composition of a selection of copper based artefacts from the International Museum of Horology in La Chaux-de-Fonds. One application is given below with a bell on a lantern clock dating from the 18th century, which was identified as a quaternary bronze CuSn11Zn1.7Pb2.7NiSi. XRF analysis of the same object confirmed that the metal is a quaternary bronze while the determined composition differed slightly CuSn5Zn8.3Pb2.1S1.8FeNiSb. The CLAMTEC tool is able to recognize the nature of the material. The information obtained with this low-cost analytical tool is sufficient for the conservator to propose conservation strategies.
 
-<3 images here>
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/1.%20Analyse%20-%20Outil%20CLAMTEC/download%20(5).png" width="200" height="150">
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/1.%20Analyse%20-%20Outil%20CLAMTEC/download.png" width="100" height="150">
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/1.%20Analyse%20-%20Outil%20CLAMTEC/download%20(1).png" width="200" height="150">
 
 *Lantern clock, 18th century. Using the CLAMTEC tool to analyse the metal of the lower bell.*
 
-<image here>
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/1.%20Analyse%20-%20Outil%20CLAMTEC/download%20(2).png" width="600" height="400">
 
 *Comparison of the plots of an unknown metal (solid lines) to those of the materials in the CLAMTEC database (dotted lines). The best matching is obtained by the results on the left. This result enables the operator to suggest that the unknown material has the following composition: CuSn11Zn1.7Pb2.7NiSi.*
 
@@ -21,5 +23,5 @@ Text of Christian Degrigny ([christian.degrigny@he-arc.ch](mailto:christian.degr
 *Reference*:
 
 **Degrigny, C., Guibert, G., Ramseyer, S., Rapp, G., Tarchini, A.**, *Qualitative analysis of historic copper alloy objects by measuring corrosion potential versus time*, in proceedings of the ICOM-CC Metal WG interim meeting, METAL 2010, Mardikian, P., Chemello, C., Watters, C. and Hull, P. (eds), Clemson University, Charleston (USA), (2010), 335-341.
-
-[[1]](https://pleco.fablab-neuch.ch/plus.php?id=8#_ftnref1) DiscoveryMat, open access at : http://projets-labinfo.he-arc.ch/projects/09it21/wiki
+***
+[1]DiscoveryMat, open access at : http://projets-labinfo.he-arc.ch/projects/09it21/wiki
