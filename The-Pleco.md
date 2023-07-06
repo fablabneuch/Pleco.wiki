@@ -1,10 +1,25 @@
 The Pleco[1] is a newly designed electrolytic pencil made from parts you fabricate and assemble yourself. It is ergonomic and easy to use. Conceived initially for the local cleaning of silver tarnish by electrolytic reduction, the Pleco enables an alternative to treating artefacts by immersion.
 
-![pleco_stylo](https://pleco.fablab-neuch.ch/kcfinder/upload/images/IMG_0143b.jpg)
-*Overview of the Pleco being used in dynamic mode. During treatment the solution is continuously supplied to and drained from the nozzle of the pencil. The tarnished silver plate on which the Pleco is applied becomes the working electrode of the electrolytic cell, while the platinum counter-electrode and vitreous carbon reference electrode are inside the conical nozzle, ©Atelier de l’Abbaye de Saint-Maurice.*
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Le%20Pleco%20The%20Pleco/IMG_0143b.jpg" alt="hand holding pleco" width="200" height="300">
 
-![pleco in process of applying ](https://pleco.fablab-neuch.ch/kcfinder/upload/images/Plomb3.jpg)
-*The Pleco used on a lead seal still attached to a flask of the Foundation of the historical material of the Swiss army. The cylindrical nozzle allows to use a large pad to treat the whole seal. The consolidative reduction being a slow process, the treatment is carried out in static mode. ©Célia Fontaine, Stiftung HAM.*
+*Overview of the Pleco being used in dynamic mode.   
+During treatment the solution is continuously   
+supplied to and drained from the nozzle of the pencil.   
+The tarnished silver plate on which the Pleco is applied   
+becomes the working electrode of the electrolytic cell,   
+while the platinum counter-electrode and vitreous carbon   
+reference electrode are inside the conical nozzle,   
+©Atelier de l’Abbaye de Saint-Maurice.*
+
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Le%20Pleco%20The%20Pleco/Plomb3.jpg" alt="hand holding pleco" width="200" height="300">
+
+*The Pleco used on a lead seal still attached   
+to a flask of the Foundation of the historical   
+material of the Swiss army. The cylindrical   
+nozzle allows to use a large pad to treat the   
+whole seal. The consolidative reduction being   
+a slow process, the treatment is carried out in   
+static mode.©Célia Fontaine, Stiftung HAM.*
 
 The principal innovation of the Pleco involves the use of diaphragm pumps to continuously supply and extract treatment solution (electrolyte) for treating the metal surface (working electrode). The 3-electrode cell at the nozzle of the pencil includes the metal to be cleaned, a platinum rod (counter-electrode) and a vitreous carbon rod (reference electrode). Also within the cell are the ends of the electrolyte circulation tubes. The nozzle is closed by a pad made from a micro-porous polyvinyl formal (PVF) foam. This material is chemically stable, has a good mechanical strength, excellent absorption and retention of the electrolyte and only slightly affects the applied electrolytic parameters.  With this system, the risk of leakage is prevented as well as any associated secondary effect.
 
