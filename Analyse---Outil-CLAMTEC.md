@@ -22,6 +22,6 @@ Texte de Christian Degrigny ([christian.degrigny(at)he-arc.ch](mailto:christian.
 
 *Référence*:
 
-**Degrigny, C., Guibert, G., Ramseyer, S., Rapp, G., Tarchini, A.**, Qualitative analysis of historic copper alloy objects by measuring corrosion potential versus time, in proceedings of the ICOM-CC Metal WG interim meeting, METAL 2010, Mardikian, P., Chemello, C., Watters, C. and Hull, P. (eds), Clemson University, Charleston (USA), (2010), 335-341.
+**Degrigny, C., Guibert, G., Ramseyer, S., Rapp, G., Tarchini, A.**, *Qualitative analysis of historic copper alloy objects by measuring corrosion potential versus time*, in proceedings of the ICOM-CC Metal WG interim meeting, METAL 2010, Mardikian, P., Chemello, C., Watters, C. and Hull, P. (eds), Clemson University, Charleston (USA), (2010), 335-341.
 
 [[1]](https://pleco.fablab-neuch.ch/plus.php?id=8#_ftnref1) DiscoveryMat, d’accès libre : http://projets-labinfo.he-arc.ch/projects/09it21/wiki
