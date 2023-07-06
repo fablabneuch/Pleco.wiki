@@ -11,3 +11,11 @@ It is not uncommon to find that the crusts covering marine iron artefacts have b
 The Ecorr versus time plots (below) show an unexpected electrochemical behaviour of the swivel gun; at least during the first two immersions (black and white plots). Ecorr decreases and its value remains stable for a long period. This behaviour is due to the slow penetration of the KOH solution to the metal surface via the corrosion product layer. If this decrease in Ecorr is repeated during successive baths, the rise of Ecorr for the third and fourth baths is faster. The plots on the right show that the majority of chlorides contained in the material are extracted during the first two baths, once the solution has reached the metal / corrosion product layer interface (Degrigny 2010).
 
 <2 images here>
+
+*Monitoring of Ecorr (left) and the concentration of extracted chlorides (right) versus time for the swivel gun immersed in successive baths of KOH (1% by weight).*
+
+Text of Christian Degrigny ([christian.degrigny@he-arc.ch](mailto:christian.degrigny@he-arc.ch))
+
+*Reference:*
+
+**Degrigny, C.**, *Use of electrochemical techniques for the conservation of metal artefacts: a review*, Journal of Solid State Electrochemistry, 14, 3, (2010) 353-361.
