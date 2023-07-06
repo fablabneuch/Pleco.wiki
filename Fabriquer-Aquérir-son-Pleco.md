@@ -12,7 +12,8 @@ L’accès en open source devrait favoriser la diffusion du Pleco. Les professio
 Le Pleco a été imaginé comme un outil à fabriquer soi-même à partir de fichiers disponibles en open source ([voir section Téléchargement](<insert the link to relevant GitHub page>)).
 
 Tout professionnel (conservateur-restaurateur ou autre) peut à partir de ces fichiers réaliser son propre Pleco.
-![hands working with pliers](https://pleco.fablab-neuch.ch/kcfinder/upload/images/IMG_5639.JPG)
+
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Fabriquer%20Aqu%C3%A9rir%20son%20Pleco/IMG_5639.jpg" alt="hands holding pliers" width="600" height="400">
 
 - Pour ceux et celles qui ne sont pas familiers de l’impression 3D et de la découpe laser, la HE-Arc CR propose en collaboration avec le FabLab de Neuchâtel des formations adaptées :
 
@@ -26,9 +27,9 @@ Christian Degrigny ([christian.degrigny(at)he-arc.ch](mailto:christian.degrigny@
 
 La première formation a eu lieu les 21-22 avril 2015 à Neuchâtel:
 
-![people watching the presentation](https://pleco.fablab-neuch.ch/kcfinder/upload/images/IMG_5603.JPG)
-![people with 3D printer](https://pleco.fablab-neuch.ch/kcfinder/upload/images/IMG_5620.JPG)
-![people in auditorium](https://pleco.fablab-neuch.ch/kcfinder/upload/images/IMG_5629.JPG)
-![people discuss something](https://pleco.fablab-neuch.ch/kcfinder/upload/images/IMG_5660.JPG)
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Fabriquer%20Aqu%C3%A9rir%20son%20Pleco/IMG_5603.jpg" width="500" height="300">
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Fabriquer%20Aqu%C3%A9rir%20son%20Pleco/IMG_5620.jpg" width="500" height="300">
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Fabriquer%20Aqu%C3%A9rir%20son%20Pleco/IMG_5629.jpg" width="500" height="300">
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Fabriquer%20Aqu%C3%A9rir%20son%20Pleco/IMG_5660.jpg" width="500" height="300">
 
 - Pour ceux qui souhaitent acquérir un Pleco monté et prêt à l’emploi, s’adresser directement à Christian Degrigny.
