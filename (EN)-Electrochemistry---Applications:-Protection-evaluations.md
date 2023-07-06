@@ -4,11 +4,11 @@
 
 Impedancemetry[1] is often used to monitor protection systems. This technique requires the use of a potentiostat and a 3-electrode cell. The picture below shows a device used to study some tested protection systems on a bronze statue located along a sea-front.
 
-<image here>
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/5.%20Evaluation%20des%20protections/download%20(8).png" width="300" height="200">
 
 *Impedancemetry used to study protection systems applied on a bronze sculpture exposed to a marine atmosphere, ©Paola Letardi.*
 
-[[1]](https://pleco.fablab-neuch.ch/plus.php?id=13#_ftnref1) A sinusoidal impulsion is imposed onto the material while its impedance (resistance) is measured.
+[1]A sinusoidal impulsion is imposed onto the material while its impedance (resistance) is measured.
 
 
 
