@@ -16,7 +16,7 @@ La polarisation du métal n’est pas menée à l’aveugle. L’objectif est de
 
 Le potentiostat est commandé par un ordinateur muni d’un logiciel de corrosion permettant de réaliser un certain nombre d’opération : suivi au cours du temps de Ecorr, tracé de l’évolution du courant en fonction du potentiel appliqué (voltammétrie linéaire), tracé de l’évolution du courant en fonction du temps à potentiel constant (chrono-ampérométrie).
 
-<image ici>
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Electrochimie%20-%20Principes%20de%20base/download.png" width="400" height="200">
 
 *Schéma d’un montage électrolytique à 3 électrodes connecté à un potentiostat commandé par un ordinateur PC.*
 
@@ -24,13 +24,13 @@ Il est possible, avec une voltammétrie linéaire cathodique, de suivre les réa
 
 Si les espèces de la solution provoquent des réactions électrochimiques, celle-ci est dite électrochimiquement active. Il est important de vérifier cette réactivité avant de s’intéresser aux réactions dues aux seuls produits de corrosion.
 
-<image ici>
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Electrochimie%20-%20Principes%20de%20base/download%20(1).png" width="300" height="200">
 
 *Voltammétries linéaires appliquées sur un métal M (oxydé) en présence d’une solution aqueuse non active électrochimiquement : polarisations cathodique (a) et anodique (b).*
 
 Une fois une réaction identifiée (réduction par exemple), il est possible de suivre la réduction provoquée au potentiel du maximum du pic correspondant  (chrono-ampérométrie) comme le montre le tracé ci-dessous.
 
-<image ici>
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Electrochimie%20-%20Principes%20de%20base/download%20(2).png" width="300" height="200">
 
 *Chrono-ampérométrie au potentiel Epmax.*
 
@@ -38,7 +38,7 @@ Dans la pratique, l’opérateur souhaitant provoquer artificiellement une réac
 
 Le matériau de la contre-électrode dépend de la solution utilisée. En milieu alcalin on tend à utiliser des grilles en acier inoxydable 316. Des plaques de plomb sont employées pour la polarisation de ce même métal en milieu neutre. Le platine, matériau considéré comme impolarisable, est préféré pour toute polarisation en milieu neutre.
 
-<image ici>
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Electrochimie%20-%20Principes%20de%20base/download%20(3).png" width="400" height="200">
 
 *Schéma d’un montage électrolytique à 2 électrodes connecté à un générateur de courant. L’électrode de référence et le voltmètre sont branchés en parallèle.*
 
@@ -48,12 +48,10 @@ Si l’immersion du métal n’est pas possible (cas de pièces composites compo
 
 Dans ce cas l’électrode de travail est mouillée par le tampon situé à l’extrémité inférieure du pinceau. La figure ci-dessous montre la manière dont la solution est renouvelée en permanence dans le tampon, lors du nettoyage électrolytique de l'argent terni.
 
-<image ici>
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Electrochimie%20-%20Principes%20de%20base/download%20(4).png" width="200" height="400">
 
 *Schéma de fonctionnement de la cellule électrolytique à l’extrémité inférieure d’un pinceau électrolytique.*
 
 Texte de Christian Degrigny ([christian.degrigny(at)he-arc.ch](mailto:christian.degrigny@he-arc.ch))
-
+***
 [[1]](https://pleco.fablab-neuch.ch/plus.php?id=6#_ftnref1) Il s’agit d’une électrode au potentiel prédéfini. Il existe plusieurs électrodes de référence (Ag-AgCl, calomel, sulfate mercureux, etc). Leur potentiel est donné par rapport à l’électrode normale à l’hydrogène – ENH (0V)).
-
-
