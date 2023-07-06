@@ -4,11 +4,13 @@ Ecorr n’est utilisé par les corrosionnistes que pour donner des tendances de 
 
 L’outil CLAMTEC a été utilisé pour déterminer la composition d’un choix d’objets base cuivre de la collection du Musée International de l’Horlogerie de La Chaux-de-Fonds. Une application est donnée ci-dessous avec le timbre inférieur de cette horloge lanterne du XVIIIe siècle identifié par l'outil CLAMTEC comme étant un bronze quaternaire de composition CuSn11Zn1.7Pb2.7NiSi alors qu’en réalité il s’agit d’un bronze quaternaire de composition CuSn5Zn8.3Pb2.1S1.8FeNiSb (analyse élémentaire par fluorescence X). L’outil CLAMTEC est donc capable de reconnaître la nature du matériau, un bronze quaternaire, avec des concentrations assez proches de la réalité. Cette information acquise avec un outil peu coûteux est suffisante au conservateur-restaurateur pour étayer son plan d’intervention.
 
-<les trois images ici>
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/1.%20Analyse%20-%20Outil%20CLAMTEC/download%20(5).png" width="200" height="150">
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/1.%20Analyse%20-%20Outil%20CLAMTEC/download.png" width="100" height="150">
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/1.%20Analyse%20-%20Outil%20CLAMTEC/download%20(1).png" width="200" height="150">
 
 *Horloge Lanterne, XVIIIe siècle. Utilisation de l’outil CLAMTEC pour analyser le matériau du timbre inférieur.*
 
-<image ici>
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/1.%20Analyse%20-%20Outil%20CLAMTEC/download%20(2).png" width="600" height="400">
 
 *Comparaison des tracés du matériau inconnu (traits pleins) et ceux des matériaux de la base de données CLAMTEC (traits pointillés). La meilleure correspondance est obtenue avec les tracés de gauche, ce qui permet de proposer pour le métal de composition inconnue la composition CuSn11Zn1.7Pb2.7NiSi.*
 
@@ -23,5 +25,5 @@ Texte de Christian Degrigny ([christian.degrigny(at)he-arc.ch](mailto:christian.
 *Référence*:
 
 **Degrigny, C., Guibert, G., Ramseyer, S., Rapp, G., Tarchini, A.**, *Qualitative analysis of historic copper alloy objects by measuring corrosion potential versus time*, in proceedings of the ICOM-CC Metal WG interim meeting, METAL 2010, Mardikian, P., Chemello, C., Watters, C. and Hull, P. (eds), Clemson University, Charleston (USA), (2010), 335-341.
-
-[[1]](https://pleco.fablab-neuch.ch/plus.php?id=8#_ftnref1) DiscoveryMat, d’accès libre : http://projets-labinfo.he-arc.ch/projects/09it21/wiki
+***
+[1] DiscoveryMat, d’accès libre : http://projets-labinfo.he-arc.ch/projects/09it21/wiki
