@@ -36,6 +36,6 @@ Texte de Christian Degrigny ([christian.degrigny(at)he-arc.ch](mailto:christian.
 
 *Références:*
 
-**Degrigny, C., Wéry, M., Vescoli, V. et Blengino, M.**, Altération et nettoyage de pièces en argent doré, Studies in Conservation, 41 (1996) 170-178.
+**Degrigny, C., Wéry, M., Vescoli, V. et Blengino, M.**, *Altération et nettoyage de pièces en argent doré*, Studies in Conservation, 41 (1996) 170-178.
 
-**Degrigny, C.**, Use of electrochemical techniques for the conservation of metal artefacts: a review, Journal of Solid State Electrochemistry, 14, 3 (2010) 353-361.
+**Degrigny, C.**, *Use of electrochemical techniques for the conservation of metal artefacts: a review*, Journal of Solid State Electrochemistry, 14, 3 (2010) 353-361.
