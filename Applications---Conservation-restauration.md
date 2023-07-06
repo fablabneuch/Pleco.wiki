@@ -14,13 +14,13 @@ Texte de Christian Degrigny ([christian.degrigny(at)he-arc.ch](mailto:christian.
 
 *Références:*
 
-**Gilbert, M.**, Friedrich Rathgen: the father of modern archaeological conservation, JAIC, (1987), 26, 2, 4, 105-120. On line at: http://cool.conservation-us.org/jaic/articles/jaic26-02-004.html. Consulted in April 2014.
+**Gilbert, M.**, *Friedrich Rathgen: the father of modern archaeological conservation*, JAIC, (1987), 26, 2, 4, 105-120. On line at: http://cool.conservation-us.org/jaic/articles/jaic26-02-004.html. Consulted in April 2014.
 
- 
-**Drayman-Weisser, T.**, Perspective on the history of the conservation of archaeological copper alloys in the USA, JAIC, (1994), 33, 2, 6, 141-152. On line at: http://cool.conservation-us.org/jaic/articles/jaic33-02-006.html. Consulted in April 2014.
+
+**Drayman-Weisser, T.**, *Perspective on the history of the conservation of archaeological copper alloys in the USA*, JAIC, (1994), 33, 2, 6, 141-152. On line at: http://cool.conservation-us.org/jaic/articles/jaic33-02-006.html. Consulted in April 2014.
  
 **Montluçon, J. et Lacoudre, N.** (eds), Les objets du Titanic - La mémoire des abîmes, Hermé JFG, (1989).
  
-**Degrigny, C.**, Use of electrochemical techniques for the conservation of metal artefacts: a review, Journal of Solid State Electrochemistry, 14, 3 (2010) 353-361.
+**Degrigny, C.**, *Use of electrochemical techniques for the conservation of metal artefacts: a review*, Journal of Solid State Electrochemistry, 14, 3 (2010) 353-361.
 
 [[1]](https://pleco.fablab-neuch.ch/plus.php?id=5#_ftnref1) Extraire des espèces agressives comme les chlorures sur les alliages cuivreux et ferreux.
