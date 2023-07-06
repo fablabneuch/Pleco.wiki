@@ -1,0 +1,11 @@
+### 5. Application en Conservation-restauration: Tenue de protections
+
+## Evaluation des protections sur des bronzes en extérieur
+
+L’impédancemétrie[1] est souvent utilisée pour suivre la tenue de systèmes de protection. Cette technique requiert l’emploi d’un potentiostat et d’un montage à 3 électrodes. Le cliché ci-dessous montre un tel montage pour l’étude de systèmes de protection appliqués sur une sculpture en bronze exposée en bordure de mer.
+
+<image ici>
+
+*Impédancemétrie utilisée pour étudier la tenue de systèmes de protection appliqués sur une sculpture en bronze exposée au milieu marin, ©Paola Letardi.*
+
+[[1]](https://pleco.fablab-neuch.ch/plus.php?id=13#_ftnref1) Le matériau est soumis à une impulsion sinusoïdale et son impédance (résistance) est calculée.
