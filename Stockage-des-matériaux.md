@@ -18,6 +18,6 @@ Texte de Christian Degrigny ([christian.degrigny(at)he-arc.ch](mailto:christian.
 
 *Référence*:
 
-**Degrigny, C.**, Use of electrochemical techniques for the conservation of metal artefacts: a review, Journal of Solid State Electrochemistry, 14, 3, (2010) 353-361.
+**Degrigny, C.**, *Use of electrochemical techniques for the conservation of metal artefacts: a review*, Journal of Solid State Electrochemistry, 14, 3, (2010) 353-361.
 
 
