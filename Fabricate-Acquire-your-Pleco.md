@@ -17,7 +17,7 @@ The Pleco has been designed as a tool you can fabricate yourself from open sourc
 
 Any professional (conservator or other) can build their own Pleco with these files.
 
-![hands working with pliers](https://pleco.fablab-neuch.ch/kcfinder/upload/images/IMG_5639.JPG)
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Fabriquer%20Aqu%C3%A9rir%20son%20Pleco/IMG_5639.jpg" alt="hands holding pliers" width="600" height="400">
 
 -For those who are not familiar with 3D printing and laser cutting, the HE-Arc CR in partnership with the FabLab-Neuchâtel offer training sessions suited to your needs :
 
@@ -31,9 +31,9 @@ Christian Degrigny ([christian.degrigny(at)he-arc.ch](mailto:christian.degrigny@
 
 The first training session was held in Neuchâtel on 21-22 April 2015:
 
-![people watching the presentation](https://pleco.fablab-neuch.ch/kcfinder/upload/images/IMG_5603.JPG)
-![people watching 3D printer](https://pleco.fablab-neuch.ch/kcfinder/upload/images/IMG_5620.JPG)
-![people in auditorium](https://pleco.fablab-neuch.ch/kcfinder/upload/images/IMG_5629.JPG)
-![people discuss something](https://pleco.fablab-neuch.ch/kcfinder/upload/images/IMG_5660.JPG)
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Fabriquer%20Aqu%C3%A9rir%20son%20Pleco/IMG_5603.jpg" width="500" height="300">
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Fabriquer%20Aqu%C3%A9rir%20son%20Pleco/IMG_5620.jpg" width="500" height="300">
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Fabriquer%20Aqu%C3%A9rir%20son%20Pleco/IMG_5629.jpg" width="500" height="300">
+<img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Fabriquer%20Aqu%C3%A9rir%20son%20Pleco/IMG_5660.jpg" width="500" height="300">
 
 -For those who are interested in acquiring a ready-to-use Pleco, enquiries can similarly be addressed to Christian Degrigny.
