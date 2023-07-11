@@ -1,2 +1,0 @@
- [![fr-FR](https://github.com/fablabneuch/Pleco/blob/main/wiki/images/france100px.png)](https://github.com/fablabneuch/Pleco/wiki)
- [![en-UK](https://github.com/fablabneuch/Pleco/blob/main/wiki/images/united-kingdom100px.png)](https://github.com/fablabneuch/Pleco/wiki/The-Pleco)
