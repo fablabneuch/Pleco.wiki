@@ -1,3 +1,5 @@
+The Pleco
+
 The Pleco[1] is a newly designed electrolytic pencil made from parts you fabricate and assemble yourself. It is ergonomic and easy to use. Conceived initially for the local cleaning of silver tarnish by electrolytic reduction, the Pleco enables an alternative to treating artefacts by immersion.
 
 <img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Le%20Pleco%20The%20Pleco/IMG_0143b.jpg" alt="hand holding pleco" width="200" height="300">
