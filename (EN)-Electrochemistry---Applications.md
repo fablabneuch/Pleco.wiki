@@ -1,6 +1,6 @@
 ## Electrochemistry
 
-Fundamentals
+[Fundamentals](https://github.com/fablabneuch/Pleco/wiki/(EN)-Electrochemistry---Applications:-Electrochemistry---Fundamentals)
  
 ## Applications
 
