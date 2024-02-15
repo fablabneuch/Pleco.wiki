@@ -1,4 +1,5 @@
-### Adresse postale
+# Liens Contacts
+## Adresse postale
 
 Haute Ecole Arc Conservation-restauration
 Espace de l'Europe 11
@@ -6,5 +7,5 @@ Espace de l'Europe 11
 Suisse
 T +41 32 930 19 19
 
-### Personnes
+## Personnes
 Christian Degrigny ([christian.degrigny(at)he-arc.ch](mailto:christian.degrigny@he-arc.ch))
