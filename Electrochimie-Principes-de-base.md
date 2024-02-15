@@ -1,3 +1,5 @@
+# Électrochimie
+## Principes de base
 L’électrochimie est une science à la frontière entre la chimie et l’électricité. Elle se base sur des réactions impliquant à la fois des espèces chimiques et des électrons. Les transferts de charges qui en découlent s'accompagnent de modification des états d'oxydation de ces espèces et donc de leur nature physico-chimique.
 
 Nous ne nous intéressons ici qu’aux réactions développées à la surface d’un métal. Deux cas sont à considérer : soit le métal est simplement mis en contact d’une solution (électrolyte) sans apport d’énergie électrique extérieure, soit il est de plus relié à une source d’alimentation qui va artificiellement faire varier son potentiel.
