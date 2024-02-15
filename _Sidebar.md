@@ -20,4 +20,4 @@
 * [2. Stockage des matériaux](https://github.com/fablabneuch/Pleco/wiki/2-Stockage-des-materiaux)
 * [3. Traitements de nettoyage](https://github.com/fablabneuch/Pleco/wiki/3-Traitements-de-nettoyage)
 * [4. Stabilisation](https://github.com/fablabneuch/Pleco/wiki/4-Stabilisation)
-* [5-Évaluation des protections](https://github.com/fablabneuch/Pleco/wiki/5-Evaluation-des-protections.md)
+* [5. Évaluation des protections](https://github.com/fablabneuch/Pleco/wiki/5-Evaluation-des-protections.md)
