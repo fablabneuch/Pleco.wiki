@@ -1,4 +1,4 @@
-[![fr-FR](https://github.com/fablabneuch/Pleco/blob/main/wiki/images/france.png)](https://github.com/fablabneuch/Pleco/wiki/home)         [![en-UK](https://github.com/fablabneuch/Pleco/blob/main/wiki/images/united-kingdom.png)](https://github.com/fablabneuch/Pleco/wiki/Home-English)
+[![fr-FR](https://github.com/fablabneuch/Pleco/blob/main/wiki/images/france.png)](https://github.com/fablabneuch/Pleco/wiki/home)         [![en-UK](https://github.com/fablabneuch/Pleco/blob/main/wiki/images/united-kingdom.png)](https://github.com/fablabneuch/Pleco/wiki/Home-EN)
 ***
 
 ## Le Pleco
@@ -15,8 +15,8 @@
 
 ## Applications
 
-* [Conservation-Restauration](https://github.com/fablabneuch/Pleco/wiki/Electrochimie-Principes-de-base)
-* [1. Conservation-Restauration](https://github.com/fablabneuch/Pleco/wiki/1-Analyse-Outil-CLAMTEC)
+* [Conservation-Restauration](https://github.com/fablabneuch/Pleco/wiki/Applications-Conservation-restauration)
+* [1. Analyse - Outil CLAMTEC](https://github.com/fablabneuch/Pleco/wiki/1-Analyse-Outil-CLAMTEC)
 * [2. Stockage des matériaux](https://github.com/fablabneuch/Pleco/wiki/2-Stockage-des-materiaux)
 * [3. Traitements de nettoyage](https://github.com/fablabneuch/Pleco/wiki/3-Traitements-de-nettoyage)
 * [4. Stabilisation](https://github.com/fablabneuch/Pleco/wiki/4-Stabilisation)
