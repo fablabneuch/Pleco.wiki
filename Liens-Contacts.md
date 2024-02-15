@@ -1,4 +1,4 @@
-# Liens Contacts
+# Liens et contacts
 ## Adresse postale
 
 Haute Ecole Arc Conservation-restauration
