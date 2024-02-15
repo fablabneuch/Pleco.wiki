@@ -1,3 +1,4 @@
+# Fabricate/Acquire your Pleco
 ## Philosophy
 
 The conservation field is considered a niche market. Therefore our objective was not to conceive the Pleco with complex and expensive techniques for mass production; like plastic injection or CNC (Computer Numerical Control) for fabrication of metallic elements. To adopt the pragmatic approach of the field, it was more realistic to fabricate a tool which conservators could take ownership of and modify according to their needs. For us it became essential to create a pencil which could be fabricated with techniques within the reach of conservators and be fully dismantled. In this way, conservators can re-make elements and make some improvements or adjustments to the intended functionality.  
