@@ -1,3 +1,4 @@
+# Fabriquer Acquérir son Pleco
 ## Philosophie
 Le domaine de la conservation-restauration est considéré comme un marché de niche. Il n’était donc pas intéressant de concevoir le Pleco en utilisant des techniques de fabrication de pièces de séries, complexes et coûteuses comme l’injection plastique ou la fabrication CNC (Computer Numerical Control) de pièces métalliques. Pour être en adéquation avec l’approche pragmatique du domaine, il est plus réaliste de fabriquer un outil que les conservateurs-restaurateurs peuvent s’approprier et modifier en fonction de leurs besoins. Il nous est donc apparu primordial de fabriquer un pinceau totalement démontable, réalisé avec des méthodes à la portée des conservateurs-restaurateurs afin qu’ils puissent re-fabriquer des pièces, apporter d’éventuelles améliorations ou ajustements aux utilisations spécifiques qui peuvent en être faites.
 
