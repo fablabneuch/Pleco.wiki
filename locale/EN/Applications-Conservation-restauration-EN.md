@@ -1,3 +1,5 @@
+# Conservation restauration applications
+
 Electrochemical (without external current) and electrolytic (with external current) techniques are commonly used industrially: for corrosion assessment, corrosion prevention and surface finishing. They are also used for jewellery (electro-deposition) and in heritage conservation-restoration. In the following we present some fields of application; specifying the conditions of use (chosen electrolyte and applied potentials).
 
 Surprisingly, electrochemical and electrolytic techniques were used in conservation-restoration as early as the end of the 19th century. Rathgen who worked as a conservation scientist for the museums of Berlin was utilizing them to stabilize[[1]](https://pleco.fablab-neuch.ch/plus.php?id=5#_ftn1) chlorinated archaeological bronzes by cathodic polarization (Gilbert 1987). In the 1920s, this treatment was pursued in the USA by Fink and Elridge who treated chlorinated Egyptian objects (Drayman Weisser 1994).
