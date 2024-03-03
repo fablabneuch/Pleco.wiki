@@ -9,7 +9,7 @@ Vous trouverez ici tous les fichiers relatif à la fabrication du Pleco.
 25.01.2017 - [[Pleco_notice_fabrication](https://pleco.fablab-neuch.ch/files/Pleco_notice_fabrication_fr.pdf)] 1,1 Mo
 
 - Liste des composants
-25.01.2017 - [[Liste des fournitures pour le Pleco](https://pleco.fablab-neuch.ch/files/Liste_fournitures_pour_Pleco[CH]_fr.pdf)] 0,25 Mo
+25.01.2017 - [[Liste_fournitures_pour_le_Pleco](https://pleco.fablab-neuch.ch/files/Liste_fournitures_pour_Pleco[CH]_fr.pdf)] 0,25 Mo
 
 - Notice de montage
 25.01.2017 - [[Pleco_montage](https://pleco.fablab-neuch.ch/files/Pleco_montage_fr.pdf)] 2,5 Mo
