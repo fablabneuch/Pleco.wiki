@@ -1,9 +1,9 @@
 [![fr-FR](https://github.com/fablabneuch/Pleco/blob/main/wiki/images/france.png)](https://github.com/fablabneuch/Pleco/wiki/home)         [![en-UK](https://github.com/fablabneuch/Pleco/blob/main/wiki/images/united-kingdom.png)](https://github.com/fablabneuch/Pleco/wiki/Home-EN)
 ***
 
-## Le Pleco
+## Pleco
 
-* [Le Pleco](https://github.com/fablabneuch/Pleco/wiki/home)
+* [Pleco](https://github.com/fablabneuch/Pleco/wiki/home)
 * [Fabriquer/Aquérir son Pleco](https://github.com/fablabneuch/Pleco/wiki/Fabriquer-Aquerir-son-Pleco)
 * [Téléchargements](https://github.com/fablabneuch/Pleco/wiki/Telechargements)
 * [Videos](https://github.com/fablabneuch/Pleco/wiki/Videos)
