@@ -6,7 +6,7 @@ Vous trouverez ici tous les fichiers relatif à la fabrication du Pleco.
 21.04.2015 - [Pleco_fr_v1.1.zip] 1,9 Mo
 
 - Notice de fabrication des pièces en impression 3D
-25.01.2017 - [Pleco_notice_fabrication] 1,1 Mo
+25.01.2017 - [[Pleco_notice_fabrication](https://pleco.fablab-neuch.ch/files/Pleco_notice_fabrication_fr.pdf)] 1,1 Mo
 
 - Liste des composants
 25.01.2017 - [[Liste des fournitures pour le Pleco](https://pleco.fablab-neuch.ch/files/Liste fournitures pour Pleco [CH]_fr.pdf)] 0,25 Mo
