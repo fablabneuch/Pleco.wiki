@@ -20,7 +20,7 @@ and defining the parameters for electrolytic treatment:
 
 In **dynamic mode** and using chrono-amperometry with the previously defined potentials ([see section Electrochemistry/ Fundamentals](<insert link to relevant github page>)), Pleco ensures the treatment required.
 
-Pleco has been applied with success to clean silver tarnish on pure silver, low-alloy silver copper alloy and gilt silver objects as well as to stabilize pure lead objects exposed to corrosive organic vapours. Preliminary steps are required in the case of high-alloy silver copper alloy. We plan to test it on other materials such as copper and iron alloys suffering from active corrosion. The objective is to stabilize these materials by removing active species.
+Pleco has been applied with success to clean silver tarnish on pure silver, low-alloy silver copper alloy (Cu <2-3% in weight) and gilt silver objects as well as to stabilize pure lead objects exposed to corrosive organic vapours. Preliminary steps are required in the case of high-alloy silver copper alloy (Cu > 3% in weight). We plan to test it on other materials such as copper and iron alloys suffering from active corrosion. The objective is to stabilize these materials by removing active species.
 
 The pencil has been optimized by the provision of a stand for Pleco when not in use.
 
