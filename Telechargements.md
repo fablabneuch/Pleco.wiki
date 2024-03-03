@@ -43,7 +43,7 @@ Vous trouverez ici tous les fichiers relatif à la fabrication du Pleco.
 ### - Articles:
 Jeanneret R., Degrigny C., Fontaine C., Witschard D., Tarchini A., Using the Pleco for electrolytic treatments of inseparable metal components on artefacts comprising organics, in METAL 2016, proceedings of the ICOM-CC Metal WG interim meeting, eds. R. Menon, C. Chemello and A. Pandya, New Delhi, (India), 2016, 228-234.
 
-Degrigny C., Jeanneret R., Witschard D., Baudin C., Bussy G., Carrel H., A new electrolytic pencil for the local cleaning of silver tarnish, Studies in Conservation, 2015, http://www.maneyonline.com/doi/pdfplus/10.1179/2047058415Y.0000000015
+Degrigny C., Jeanneret R., Witschard D., Baudin C., Bussy G., Carrel H., A new electrolytic pencil for the local cleaning of silver tarnish, Studies in Conservation, 2015.
 
 Degrigny C., Jeanneret R., Witschard D., Local cleaning of tarnished Saint Candide reliquary head of the Treasury of Saint-Maurice Abbey, Valais (Switzerland) with the Pleco electrolytic pencil, e-preservation science, 12, 2015, 20-27, http://www.morana-rtd.com/e-preservationscience/2015/ePS_2015_a4_Degrigny.pdf
 
