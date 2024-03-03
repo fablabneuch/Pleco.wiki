@@ -8,4 +8,4 @@ Suisse
 T +41 32 930 19 19
 
 ## Personnes
-Christian Degrigny ([christian.degrigny(at)he-arc.ch](mailto:christian.degrigny@he-arc.ch))
+Christian Degrigny ([christian.degrigny@he-arc.ch](mailto:christian.degrigny@he-arc.ch))
