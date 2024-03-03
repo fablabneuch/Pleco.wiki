@@ -10,22 +10,20 @@ The principal innovation of Pleco involves the use of diaphragm pumps to continu
 
 In **static mode**, Pleco enables characterization of the alteration using cathodic linear voltammetry  ([see section Electrochemistry/ Fundamentals](<insert link to relevant github page>)). In the case of silver tarnish:
 
-- Tarnishing due to handling (peak AgCl⇒Ag),
-
-- Tarnishing due to the presence of reduced sulphur species in the atmosphere  (peak Ag2S⇒Ag).
+* Tarnishing due to handling (peak AgCl⇒Ag),
+* Tarnishing due to the presence of reduced sulphur species in the atmosphere  (peak Ag2S⇒Ag).
 
 and defining the parameters for electrolytic treatment:
 
-- Cathodic potential to reduce silver tarnish (maximum of the peaks AgCl⇒Ag or Ag2S⇒Ag),
+* Cathodic potential to reduce silver tarnish (somewhere on the peaks AgCl⇒Ag or Ag2S⇒Ag),
+* Anodic potential to dissolve reduced silver on gilt silver (somewhere on the peak Agreduced⇒Ag+).
 
-- Anodic potential to dissolve reduced silver on gilt silver (maximum of the peak Agreduced⇒Ag+).
+In **dynamic mode** and using chrono-amperometry with the previously defined potentials ([see section Electrochemistry/ Fundamentals](<insert link to relevant github page>)), Pleco ensures the treatment required.
 
-In **dynamic mode** and using chrono-amperometry with the previously defined potentials ([see section Electrochemistry/ Fundamentals](<insert link to relevant github page>)), the Pleco ensures the treatment required.
+Pleco has been applied with success to clean silver tarnish on pure silver, low-alloy silver copper alloy and gilt silver objects as well as to stabilize pure lead objects exposed to corrosive organic vapours. Preliminary steps are required in the case of high-alloy silver copper alloy. We plan to test it on other materials such as copper and iron alloys suffering from active corrosion. The objective is to stabilize these materials by removing active species.
 
-The Pleco has been applied with success to clean silver tarnish on silver and gilt silver objects as well as to stabilize active lead exposed to corrosive organic vapours. We plan to test it on other materials such as copper and iron alloys suffering from active corrosion. The objective is to stabilize these materials by removing active species.
+The pencil has been optimized by the provision of a stand for Pleco when not in use.
 
-The pencil has been optimized by the provision of a stand for the Pleco when not in use and the development of a cheaper pumping system ([see section Downloads / Accessories](<insert link to relevant github page>)). The latter exists only as a prototype which use should be validated in the next months.
-
-The Pleco was fabricated within the framework of the Saint-Maurice research project, which was funded by the Competence Network of Design and Visual Arts at the University of Applied Sciences, Western Switzerland (HES-SO) and also by regional funding. The project was carried out with close collaboration between the Conservation Research Unit at the University of Applied Sciences Arc (UR-Arc CR) in Neuchâtel, the conservation workshop of Saint-Maurice Abbey (Valais) and the Institute of Art History and Museology at the University of Neuchâtel. The ergonomics of the pencil were improved through the partnership with EDANA at HE-Arc Engineering, Neuchâtel. The design and fabrication of the Pleco also benefited from the input of the FabLab, Neuchâtel, which provided its fast prototyping technologies (3D printing and laser cutting); thereby reducing the production cost of the Pleco ([see section Downloading / Report of Saint-Maurice research project)](https://pleco.fablab-neuch.ch/plus.php?id=2). The FabLab is also hosting this site.
+Pleco was fabricated within the framework of the Saint-Maurice research project, which was funded by the Competence Network of Design and Visual Arts at the University of Applied Sciences, Western Switzerland (HES-SO) and also by regional funding. The project was carried out with close collaboration between the Conservation Research Unit at the University of Applied Sciences Arc (UR-Arc CR) in Neuchâtel, the conservation workshop of Saint-Maurice Abbey (Valais) and the Institute of Art History and Museology at the University of Neuchâtel. The ergonomics of the pencil were improved through the partnership with EDANA at HE-Arc Engineering, Neuchâtel. The design and fabrication of Pleco also benefited from the input of the FabLab, Neuchâtel, which provided its fast prototyping technologies (3D printing and laser cutting); thereby reducing the production cost of Pleco ([see section Downloading / Report of Saint-Maurice research project)](https://pleco.fablab-neuch.ch/plus.php?id=2). The FabLab is also hosting this site.
 ***
 [1]The name Pleco was chosen after the fish which cleans aquariums.
