@@ -12,7 +12,7 @@ Vous trouverez ici tous les fichiers relatif à la fabrication du Pleco.
 25.01.2017 - [Liste des fournitures pour le Pleco] 0,25 Mo
 
 - Notice de montage
-25.01.2017 - [Pleco_montage] 2,5 Mo
+25.01.2017 - [Pleco_montage](https://pleco.fablab-neuch.ch/files/Pleco_montage_fr.pdf)] 2,5 Mo
 
 ## Fichier d'installation du Pleco
 
