@@ -25,7 +25,7 @@ For those who are not familiar with 3D printing and laser cutting, the HE-Arc CR
 * Introduction to making Pleco,
 * Using a Pleco in conservation-restoration.
 
-Training sessions (charged) are organized on request in Neuchâtel or abroad. Enquiries can be addressed to: Christian Degrigny ([christian.degrigny(at)he-arc.ch](mailto:christian.degrigny@he-arc.ch)).
+Training sessions (charged) are organized on request in Neuchâtel or abroad. Enquiries can be addressed to: Christian Degrigny ([christian.degrigny@he-arc.ch](mailto:christian.degrigny@he-arc.ch)).
 
 The first training session was held in Neuchâtel on 21-22 April 2015:
 
