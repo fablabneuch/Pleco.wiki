@@ -21,7 +21,7 @@ Pour ceux et celles qui ne sont pas familiers de l’impression 3D et de la déc
 * Initiation à la fabrication du Pleco,
 * Sensibilisation à son utilisation en conservation-restauration.
 
-Des formations (payantes) sont organisées sur demande à Neuchâtel ou à l'étranger. S’adresser pour cela à : Christian Degrigny ([christian.degrigny(at)he-arc.ch](mailto:christian.degrigny@he-arc.ch)).
+Des formations (payantes) sont organisées sur demande à Neuchâtel ou à l'étranger. S’adresser pour cela à : Christian Degrigny ([christian.degrigny@he-arc.ch](mailto:christian.degrigny@he-arc.ch)).
 
 La première formation a eu lieu les 21-22 avril 2015 à Neuchâtel :
 
