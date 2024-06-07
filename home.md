@@ -19,6 +19,8 @@ Et de définir les paramètres de traitement électrolytique :
 * Potentiel cathodique de réduction du ternissement sur l'argent (sur les pics AgCl⇒Ag ou Ag2S⇒Ag),
 * Potentiel anodique de mise en solution de l’argent réduit sur l'argent doré (sur le pic Agréduit⇒Ag+).
 
+Les composés du cuivre sont dissouts à l'aide d'une solution complexante (EDTA tétrasodique).
+
 **En position dynamique** et par chrono-ampérométrie aux potentiels prédéfinis ([voir section Electrochimie / Principes de base](<un lien vers la page GitHub pertinente>)), Pleco assure le traitement souhaité.
 
 Pleco a été appliqué avec succès pour l'élimination du ternissement sur des pièces en argent pur, en alliage argent-cuivre peu allié (Cu <2-3% en poids) et argent doré, ainsi que pour la stabilisation du plomb altéré suite à l'exposition à des vapeurs organiques corrosives. Des étapes préliminaires sont à considérer dans le cas des alliages argent-cuivre fortement alliés (Cu >3 % en poids). On envisage de le tester sur d’autres matériaux : alliages cuivreux ou ferreux sujets à des phénomènes de corrosion active. L’objectif est de stabiliser ces matériaux par l’élimination des espèces actives.
