@@ -11,7 +11,8 @@ La grande innovation du Pleco est l’apport et l’extraction continus de la so
 **En position statique** Pleco permet, par voltammétrie linéaire cathodique ([voir section Electrochimie / Principes de base](<un lien vers la page GitHub pertinente>)), de déterminer la nature de l'altération. Dans le cas de l'argent terni: 
 
 * Ternissement dû à la manipulation (pic AgCl⇒Ag),
-* Ternissement dû à la présence d’une atmosphère soufrée (pic Ag2S⇒Ag).
+* Ternissement dû à la présence d’une atmosphère soufrée (pic Ag2S⇒Ag),
+* Ternissement dû aux composés du cuivre (dans le cas d'un alliage Ag-Cu): Cu-O, Cu-S, Ag-Cu-S.
 
 Et de définir les paramètres de traitement électrolytique :
 
