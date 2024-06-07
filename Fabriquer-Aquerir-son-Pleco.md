@@ -28,5 +28,5 @@ La première formation a eu lieu les 21-22 avril 2015 à Neuchâtel :
 <img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Fabriquer%20Aqu%C3%A9rir%20son%20Pleco/IMG_5603.jpg" width="375" height="225"> <img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Fabriquer%20Aqu%C3%A9rir%20son%20Pleco/IMG_5620.jpg" width="375" height="225">
 
 <img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Fabriquer%20Aqu%C3%A9rir%20son%20Pleco/IMG_5629.jpg" width="375" height="225"> <img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Fabriquer%20Aqu%C3%A9rir%20son%20Pleco/IMG_5660.jpg" width="375" height="225">
-Degr
+
 Pour ceux qui souhaitent acquérir un Pleco monté et prêt à l’emploi, s’adresser directement à Christian Degrigny([christian.degrigny@he-arc.ch](mailto:christian.degrigny@he-arc.ch)).
