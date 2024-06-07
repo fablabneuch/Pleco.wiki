@@ -34,4 +34,4 @@ The first training session was held in Neuchâtel on 21-22 April 2015:
 <img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Fabriquer%20Aqu%C3%A9rir%20son%20Pleco/IMG_5629.jpg" width="375" height="225">
 <img src="https://github.com/fablabneuch/Pleco/blob/main/wiki/images/Fabriquer%20Aqu%C3%A9rir%20son%20Pleco/IMG_5660.jpg" width="375" height="225">
 
-For those who are interested in acquiring a ready-to-use Pleco, enquiries can similarly be addressed to Christian Degrigny.
+For those who are interested in acquiring a ready-to-use Pleco, enquiries can similarly be addressed to Christian Degrigny ([christian.degrigny@he-arc.ch](mailto:christian.degrigny@he-arc.ch)).
