@@ -16,7 +16,7 @@
 ## Applications
 
 * [Conservation-Restauration](https://github.com/fablabneuch/Pleco/wiki/Applications-Conservation-restauration-EN)
-* [1. Analysis - CLAMTEC tool](https://github.com/fablabneuch/Pleco/wiki/1-Analyse-Outil-CLAMTEC-EN)
+* [1. Analysis - Discovery Mat](https://github.com/fablabneuch/Pleco/wiki/1-Analyse-Outil-Discovery-Mat-EN)
 * [2. Storage of the materials](https://github.com/fablabneuch/Pleco/wiki/2-Stockage-des-materiaux-EN)
 * [3. Cleaning treatments](https://github.com/fablabneuch/Pleco/wiki/3-Traitements-de-nettoyage-EN)
 * [4. Stabilisation](https://github.com/fablabneuch/Pleco/wiki/4-Stabilisation-EN)
