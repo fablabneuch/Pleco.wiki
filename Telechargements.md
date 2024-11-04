@@ -6,22 +6,22 @@ Vous trouverez ici tous les fichiers relatif à la fabrication du Pleco.
 13.03.2020 - [[Fichiers de fabrication](../tree/main/Fabrication)]
 
 - Notice de fabrication des pièces en impression 3D
-25.01.2017 - [[Pleco_notice_fabrication](../tree/main/Documentation/Montage%20et%20utilisation%20du%20Pleco/Pleco_montage_fr.pdf)] 1,1 Mo
+25.01.2017 - [[Pleco_notice_fabrication](../tree/main/Documentation/Montage%20et%20utilisation%20du%20Pleco/Pleco_notice_fabrication_fr.pdf)] 1,1 Mo
 
 - Liste des composants
 25.01.2017 - [[Liste_fournitures_pour_le_Pleco](../tree/main/Documentation/Montage%20et%20utilisation%20du%20Pleco/Liste%20fournitures%20pour%20Pleco%20%5BCH%5D_fr.pdf)] 0,25 Mo
 
 - Notice de montage
-25.01.2017 - [[Pleco_montage](https://pleco.fablab-neuch.ch/files/Pleco_montage_fr.pdf)] 2,5 Mo
+25.01.2017 - [[Pleco_notice_fabrication](../tree/main/Documentation/Montage%20et%20utilisation%20du%20Pleco/Pleco_montage_fr.pdf)] 1,1 Mo
 
 ## Fichier d'installation du Pleco
 
 - Notice d'installation du Pleco
-14.07.2014 - [[Pleco_installation](https://pleco.fablab-neuch.ch/files/Pleco_installation_fr_v1.0.pdf)] 0,8 Mo
+14.07.2014 - [[Pleco_installation](../tree/main/Documentation/Montage%20et%20utilisation%20du%20Pleco/Pleco_installation_fr_v1.0.pdf)] 0,8 Mo
 
 ## Accessoires
 - Fichiers de fabrication du boîtier de contrôle
-[.](https://pleco.fablab-neuch.ch/files/Pompes.pdf)..à venir
+  ...à venir
 
 - Fichiers de fabrication du support du Pleco
 04.07.2014 - [[Pleco_support_fr_v1.0.zip](https://pleco.fablab-neuch.ch/files/Pleco_support_Fr_v1.0.pdf)] 0,4 Mo
