@@ -6,10 +6,10 @@ Vous trouverez ici tous les fichiers relatif à la fabrication du Pleco.
 13.03.2020 - [[Fichiers de fabrication](../tree/main/Fabrication)]
 
 - Notice de fabrication des pièces en impression 3D
-25.01.2017 - [[Pleco_notice_fabrication](https://github.com/fablabneuch/Pleco/blob/5733d614984820e7591f44aed5b7a631c0d603f6/Documentation/Montage%20et%20utilisation%20du%20Pleco/Pleco_montage_fr.pdf)] 1,1 Mo
+25.01.2017 - [[Pleco_notice_fabrication](../tree/main/Documentation/Montage%20et%20utilisation%20du%20Pleco/Pleco_montage_fr.pdf)] 1,1 Mo
 
 - Liste des composants
-25.01.2017 - [[Liste_fournitures_pour_le_Pleco](https://pleco.fablab-neuch.ch/files/Liste_fournitures_pour_Pleco[CH]_fr.pdf)] 0,25 Mo
+25.01.2017 - [[Liste_fournitures_pour_le_Pleco](../tree/main/Documentation/Montage%20et%20utilisation%20du%20Pleco/Liste%20fournitures%20pour%20Pleco[CH] fr.pdf)] 0,25 Mo
 
 - Notice de montage
 25.01.2017 - [[Pleco_montage](https://pleco.fablab-neuch.ch/files/Pleco_montage_fr.pdf)] 2,5 Mo
