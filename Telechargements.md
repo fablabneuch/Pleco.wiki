@@ -3,7 +3,7 @@
 Vous trouverez ici tous les fichiers relatif à la fabrication du Pleco.
 
 - Fichiers de fabrication (impressions 3D et découpes laser)
-13.03.2020 - [[Fichiers de fabrication](https://github.com/fablabneuch/Pleco/tree/5733d614984820e7591f44aed5b7a631c0d603f6/Fabrication)]
+13.03.2020 - [[Fichiers de fabrication](../tree/main/Fabrication)]
 
 - Notice de fabrication des pièces en impression 3D
 25.01.2017 - [[Pleco_notice_fabrication](https://github.com/fablabneuch/Pleco/blob/5733d614984820e7591f44aed5b7a631c0d603f6/Documentation/Montage%20et%20utilisation%20du%20Pleco/Pleco_montage_fr.pdf)] 1,1 Mo
