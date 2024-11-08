@@ -10,7 +10,7 @@ Le laboratoire Arc’Antique de Nantes a poursuivi ces efforts depuis les année
 
 Depuis d’autres travaux ont été menés en particulier dans le domaine analytique et les conditions de traitement des objets métalliques patrimoniaux ont été encore affinées.
 
-Texte de Christian Degrigny ([christian.degrigny(at)he-arc.ch](mailto:christian.degrigny@he-arc.ch))
+Texte de Christian Degrigny ([christian.degrigny@he-arc.ch](mailto:christian.degrigny@he-arc.ch))
 
 *Références:*
 
