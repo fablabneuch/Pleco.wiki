@@ -3,7 +3,7 @@
 
 ## The Pleco
 
-* [Le Pleco](https://github.com/fablabneuch/Pleco/wiki/home-EN)
+* [The Pleco](https://github.com/fablabneuch/Pleco/wiki/home-EN)
 * [Fabricate/Acquire your Pleco](https://github.com/fablabneuch/Pleco/wiki/Fabriquer-Aquerir-son-Pleco-EN)
 * [Downloads](https://github.com/fablabneuch/Pleco/wiki/Telechargements-EN)
 * [Videos](https://github.com/fablabneuch/Pleco/wiki/Videos-EN)

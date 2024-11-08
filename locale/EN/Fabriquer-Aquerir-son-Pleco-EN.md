@@ -7,14 +7,14 @@ After careful consideration, we decided to use fabrication techniques commonly e
 
 The FabLab approach advocates the sharing of knowledge related to the available production methods. The sophisticated skills required to use these technologies are accessible to conservators. These FabLabs are constantly evolving and can be found in several countries. When an end-user wants to modify their Pleco, they just need to produce a computer-assisted 2D or 3D drawing and visit their nearest FabLab. They can then fabricate new elements with the help of other FabLab users.
 
-Since any contributor can improve Pleco, it is intended to be a tool which evolves via collaborative and open routes: under the Creative Commons patent Attribution-NonCommercial-ShareAlike 3.0 Unported. With the fabrication files and Pleco assembly instructions ([see section Downloads)](https://pleco.fablab-neuch.ch/plus.php?id=2) as well as the technical support of FabLabs, any interested professional can conceive their Pleco and share experiences with other end-users. The optimization of Pleco will continue through the network of its end-users.
+Since any contributor can improve Pleco, it is intended to be a tool which evolves via collaborative and open routes: under the Creative Commons patent Attribution-NonCommercial-ShareAlike 3.0 Unported. With the fabrication files and Pleco assembly instructions ([see section Downloads)](https://github.com/fablabneuch/Pleco/wiki/Telechargements-EN) as well as the technical support of FabLabs, any interested professional can conceive their Pleco and share experiences with other end-users. The optimization of Pleco will continue through the network of its end-users.
 
 The open source access should favour the implementation of Pleco. At present, interested professionals are those in the heritage conservation field, but we hope to raise interest from professionals in other sectors (e.g. metal corrosion control engineering for industry). 
 
  
 
 ## Do it yourself!
-Pleco has been designed as a tool you can fabricate yourself from open source files ([see section Downloads](https://pleco.fablab-neuch.ch/plus.php?id=2&lang=en)).
+Pleco has been designed as a tool you can fabricate yourself from open source files ([see section Downloads](https://github.com/fablabneuch/Pleco/wiki/Telechargements-EN)).
 
 Any professional (conservator or other) can build their own Pleco with these files.
 
